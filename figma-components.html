@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Figma Components - 김승욱 교수 랜딩페이지</title>
+    <link rel="stylesheet" href="design-system.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        /* Figma Components Demo Styles */
+        .figma-demo {
+            padding: var(--space-8);
+            background: var(--color-bg-secondary);
+            min-height: 100vh;
+        }
+        
+        .component-section {
+            margin-bottom: var(--space-16);
+            padding: var(--space-8);
+            background: var(--color-bg-primary);
+            border-radius: var(--radius-xl);
+            box-shadow: var(--shadow-sm);
+        }
+        
+        .component-title {
+            font-size: var(--font-size-2xl);
+            font-weight: var(--font-weight-bold);
+            color: var(--color-text-primary);
+            margin-bottom: var(--space-6);
+            padding-bottom: var(--space-2);
+            border-bottom: 2px solid var(--color-primary-600);
+        }
+        
+        .component-grid {
+            display: grid;
+            gap: var(--space-6);
+            margin-bottom: var(--space-8);
+        }
+        
+        .component-item {
+            padding: var(--space-6);
+            border: 1px solid var(--color-border-primary);
+            border-radius: var(--radius-lg);
+            background: var(--color-bg-primary);
+        }
+        
+        .component-label {
+            font-size: var(--font-size-sm);
+            font-weight: var(--font-weight-medium);
+            color: var(--color-text-secondary);
+            margin-bottom: var(--space-3);
+            text-transform: uppercase;
+            letter-spacing: var(--letter-spacing-wide);
+        }
+        
+        .color-palette {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+            gap: var(--space-4);
+        }
+        
+        .color-item {
+            text-align: center;
+        }
+        
+        .color-swatch {
+            width: 100%;
+            height: 60px;
+            border-radius: var(--radius-lg);
+            margin-bottom: var(--space-2);
+            border: 1px solid var(--color-border-primary);
+        }
+        
+        .color-name {
+            font-size: var(--font-size-xs);
+            font-weight: var(--font-weight-medium);
+            color: var(--color-text-secondary);
+        }
+        
+        .typography-sample {
+            margin-bottom: var(--space-4);
+        }
+        
+        .spacing-demo {
+            display: flex;
+            align-items: center;
+            gap: var(--space-4);
+            margin-bottom: var(--space-4);
+        }
+        
+        .spacing-box {
+            background: var(--color-primary-200);
+            border: 1px solid var(--color-primary-300);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--color-primary-700);
+            font-weight: var(--font-weight-medium);
+            font-size: var(--font-size-sm);
+        }
+        
+        .shadow-demo {
+            width: 100px;
+            height: 100px;
+            background: var(--color-bg-primary);
+            border-radius: var(--radius-lg);
+            margin: var(--space-4);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--color-text-secondary);
+            font-size: var(--font-size-sm);
+        }
+        
+        .component-variants {
+            display: flex;
+            gap: var(--space-4);
+            flex-wrap: wrap;
+            margin-bottom: var(--space-6);
+        }
+        
+        .icon-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(60px, 1fr));
+            gap: var(--space-4);
+        }
+        
+        .icon-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: var(--space-4);
+            border: 1px solid var(--color-border-primary);
+            border-radius: var(--radius-lg);
+            background: var(--color-bg-primary);
+            transition: all var(--transition-base);
+        }
+        
+        .icon-item:hover {
+            background: var(--color-bg-secondary);
+            transform: translateY(-2px);
+        }
+        
+        .icon-item i {
+            font-size: var(--font-size-2xl);
+            color: var(--color-primary-600);
+            margin-bottom: var(--space-2);
+        }
+        
+        .icon-label {
+            font-size: var(--font-size-xs);
+            color: var(--color-text-secondary);
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="figma-demo">
+        <div class="container">
+            <h1 class="heading heading-1 text-center">Figma Design System</h1>
+            <p class="text-lg text-secondary text-center" style="margin-bottom: var(--space-12);">
+                김승욱 교수 랜딩페이지를 위한 체계적인 디자인 시스템
+            </p>
+
+            <!-- Color System -->
+            <div class="component-section">
+                <h2 class="component-title">Color System</h2>
+                
+                <div class="component-item">
+                    <div class="component-label">Primary Colors</div>
+                    <div class="color-palette">
+                        <div class="color-item">
+                            <div class="color-swatch" style="background-color: var(--color-primary-50);"></div>
+                            <div class="color-name">Primary 50</div>
+                        </div>
+                        <div class="color-item">
+                            <div class="color-swatch" style="background-color: var(--color-primary-100);"></div>
+                            <div class="color-name">Primary 100</div>
+                        </div>
+                        <div class="color-item">
+                            <div class="color-swatch" style="background-color: var(--color-primary-200);"></div>
+                            <div class="color-name">Primary 200</div>
+                        </div>
+                        <div class="color-item">
+                            <div class="color-swatch" style="background-color: var(--color-primary-300);"></div>
+                            <div class="color-name">Primary 300</div>
+                        </div>
+                        <div class="color-item">
+                            <div class="color-swatch" style="background-color: var(--color-primary-400);"></div>
+                            <div class="color-name">Primary 400</div>
+                        </div>
+                        <div class="color-item">
+                            <div class="color-swatch" style="background-color: var(--color-primary-500);"></div>
+                            <div class="color-name">Primary 500</div>
+                        </div>
+                        <div class="color-item">
+                            <div class="color-swatch" style="background-color: var(--color-primary-600);"></div>
+                            <div class="color-name">Primary 600</div>
+                        </div>
+                        <div class="color-item">
+                            <div class="color-swatch" style="background-color: var(--color-primary-700);"></div>
+                            <div class="color-name">Primary 700</div>
+                        </div>
+                        <div class="color-item">
+                            <div class="color-swatch" style="background-color: var(--color-primary-800);"></div>
+                            <div class="color-name">Primary 800</div>
+                        </div>
+                        <div class="color-item">
+                            <div class="color-swatch" style="background-color: var(--color-primary-900);"></div>
+                            <div class="color-name">Primary 900</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="component-item">
+                    <div class="component-label">Neutral Colors</div>
+                    <div class="color-palette">
+                        <div class="color-item">
+                            <div class="color-swatch" style="background-color: var(--color-neutral-50);"></div>
+                            <div class="color-name">Neutral 50</div>
+                        </div>
+                        <div class="color-item">
+                            <div class="color-swatch" style="background-color: var(--color-neutral-100);"></div>
+                            <div class="color-name">Neutral 100</div>
+                        </div>
+                        <div class="color-item">
+                            <div class="color-swatch" style="background-color: var(--color-neutral-200);"></div>
+                            <div class="color-name">Neutral 200</div>
+                        </div>
+                        <div class="color-item">
+                            <div class="color-swatch" style="background-color: var(--color-neutral-300);"></div>
+                            <div class="color-name">Neutral 300</div>
+                        </div>
+                        <div class="color-item">
+                            <div class="color-swatch" style="background-color: var(--color-neutral-400);"></div>
+                            <div class="color-name">Neutral 400</div>
+                        </div>
+                        <div class="color-item">
+                            <div class="color-swatch" style="background-color: var(--color-neutral-500);"></div>
+                            <div class="color-name">Neutral 500</div>
+                        </div>
+                        <div class="color-item">
+                            <div class="color-swatch" style="background-color: var(--color-neutral-600);"></div>
+                            <div class="color-name">Neutral 600</div>
+                        </div>
+                        <div class="color-item">
+                            <div class="color-swatch" style="background-color: var(--color-neutral-700);"></div>
+                            <div class="color-name">Neutral 700</div>
+                        </div>
+                        <div class="color-item">
+                            <div class="color-swatch" style="background-color: var(--color-neutral-800);"></div>
+                            <div class="color-name">Neutral 800</div>
+                        </div>
+                        <div class="color-item">
+                            <div class="color-swatch" style="background-color: var(--color-neutral-900);"></div>
+                            <div class="color-name">Neutral 900</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Typography System -->
+            <div class="component-section">
+                <h2 class="component-title">Typography System</h2>
+                
+                <div class="component-item">
+                    <div class="component-label">Headings</div>
+                    <div class="typography-sample">
+                        <h1 class="heading heading-1">Heading 1 - 김승욱 교수</h1>
+                        <h2 class="heading heading-2">Heading 2 - K-MOOC 전문 강의자</h2>
+                        <h3 class="heading heading-3">Heading 3 - 전문 분야</h3>
+                        <h4 class="heading heading-4">Heading 4 - 교육 철학</h4>
+                        <h5 class="heading heading-5">Heading 5 - 강의 소개</h5>
+                        <h6 class="heading heading-6">Heading 6 - 연락처</h6>
+                    </div>
+                </div>
+
+                <div class="component-item">
+                    <div class="component-label">Body Text</div>
+                    <div class="typography-sample">
+                        <p class="text-lg">Large text - 실무 중심의 교육을 통해 학습자들이 실제 업무에서 바로 활용할 수 있는 지식과 스킬을 습득할 수 있도록 돕습니다.</p>
+                        <p class="text-base">Base text - 빅데이터와 메타버스 시대의 혁신적인 서비스 경영을 연구하고 교육하는 전문가입니다.</p>
+                        <p class="text-sm">Small text - 최신 기술 트렌드를 반영한 실습 중심의 강의로 디지털 시대의 리더를 양성합니다.</p>
+                        <p class="text-xs">Extra small text - K-MOOC에서 무료로 수강하실 수 있습니다.</p>
+                    </div>
+                </div>
+
+                <div class="component-item">
+                    <div class="component-label">Font Weights</div>
+                    <div class="typography-sample">
+                        <p class="font-light">Light weight text</p>
+                        <p class="font-normal">Normal weight text</p>
+                        <p class="font-medium">Medium weight text</p>
+                        <p class="font-semibold">Semibold weight text</p>
+                        <p class="font-bold">Bold weight text</p>
+                        <p class="font-extrabold">Extrabold weight text</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Button System -->
+            <div class="component-section">
+                <h2 class="component-title">Button System</h2>
+                
+                <div class="component-item">
+                    <div class="component-label">Button Variants</div>
+                    <div class="component-variants">
+                        <button class="btn btn-primary">Primary Button</button>
+                        <button class="btn btn-secondary">Secondary Button</button>
+                        <button class="btn btn-ghost">Ghost Button</button>
+                    </div>
+                </div>
+
+                <div class="component-item">
+                    <div class="component-label">Button Sizes</div>
+                    <div class="component-variants">
+                        <button class="btn btn-primary btn-sm">Small Button</button>
+                        <button class="btn btn-primary">Base Button</button>
+                        <button class="btn btn-primary btn-lg">Large Button</button>
+                    </div>
+                </div>
+
+                <div class="component-item">
+                    <div class="component-label">Button States</div>
+                    <div class="component-variants">
+                        <button class="btn btn-primary">Normal</button>
+                        <button class="btn btn-primary" disabled>Disabled</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card System -->
+            <div class="component-section">
+                <h2 class="component-title">Card System</h2>
+                
+                <div class="component-item">
+                    <div class="component-label">Basic Card</div>
+                    <div class="card" style="max-width: 400px;">
+                        <div class="card-header">
+                            <h3 class="heading heading-4">빅데이터와 고객관계관리</h3>
+                            <p class="text-sm text-secondary">2021년 개설</p>
+                        </div>
+                        <div class="card-body">
+                            <p class="text-base">빅데이터를 활용한 고객관계관리(CRM)의 이론과 실무를 학습합니다. 고객 데이터 분석을 통한 인사이트 도출 및 마케팅 전략 수립 방법을 다룹니다.</p>
+                        </div>
+                        <div class="card-footer">
+                            <button class="btn btn-primary btn-sm">강의 보기</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Spacing System -->
+            <div class="component-section">
+                <h2 class="component-title">Spacing System</h2>
+                
+                <div class="component-item">
+                    <div class="component-label">Spacing Scale</div>
+                    <div class="spacing-demo">
+                        <div class="spacing-box" style="width: var(--space-1); height: var(--space-1);">1</div>
+                        <div class="spacing-box" style="width: var(--space-2); height: var(--space-2);">2</div>
+                        <div class="spacing-box" style="width: var(--space-4); height: var(--space-4);">4</div>
+                        <div class="spacing-box" style="width: var(--space-6); height: var(--space-6);">6</div>
+                        <div class="spacing-box" style="width: var(--space-8); height: var(--space-8);">8</div>
+                        <div class="spacing-box" style="width: var(--space-12); height: var(--space-12);">12</div>
+                        <div class="spacing-box" style="width: var(--space-16); height: var(--space-16);">16</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Shadow System -->
+            <div class="component-section">
+                <h2 class="component-title">Shadow System</h2>
+                
+                <div class="component-item">
+                    <div class="component-label">Shadow Variants</div>
+                    <div style="display: flex; gap: var(--space-8); flex-wrap: wrap;">
+                        <div class="shadow-demo" style="box-shadow: var(--shadow-xs);">XS</div>
+                        <div class="shadow-demo" style="box-shadow: var(--shadow-sm);">SM</div>
+                        <div class="shadow-demo" style="box-shadow: var(--shadow-base);">Base</div>
+                        <div class="shadow-demo" style="box-shadow: var(--shadow-md);">MD</div>
+                        <div class="shadow-demo" style="box-shadow: var(--shadow-lg);">LG</div>
+                        <div class="shadow-demo" style="box-shadow: var(--shadow-xl);">XL</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Icon System -->
+            <div class="component-section">
+                <h2 class="component-title">Icon System</h2>
+                
+                <div class="component-item">
+                    <div class="component-label">Primary Icons</div>
+                    <div class="icon-grid">
+                        <div class="icon-item">
+                            <i class="fas fa-user-graduate"></i>
+                            <div class="icon-label">Graduate</div>
+                        </div>
+                        <div class="icon-item">
+                            <i class="fas fa-chart-line"></i>
+                            <div class="icon-label">Analytics</div>
+                        </div>
+                        <div class="icon-item">
+                            <i class="fas fa-database"></i>
+                            <div class="icon-label">Database</div>
+                        </div>
+                        <div class="icon-item">
+                            <i class="fas fa-vr-cardboard"></i>
+                            <div class="icon-label">VR</div>
+                        </div>
+                        <div class="icon-item">
+                            <i class="fas fa-users"></i>
+                            <div class="icon-label">Users</div>
+                        </div>
+                        <div class="icon-item">
+                            <i class="fas fa-brain"></i>
+                            <div class="icon-label">AI</div>
+                        </div>
+                        <div class="icon-item">
+                            <i class="fas fa-graduation-cap"></i>
+                            <div class="icon-label">Education</div>
+                        </div>
+                        <div class="icon-item">
+                            <i class="fas fa-certificate"></i>
+                            <div class="icon-label">Certificate</div>
+                        </div>
+                        <div class="icon-item">
+                            <i class="fas fa-globe"></i>
+                            <div class="icon-label">Global</div>
+                        </div>
+                        <div class="icon-item">
+                            <i class="fas fa-arrow-right"></i>
+                            <div class="icon-label">Arrow</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Layout System -->
+            <div class="component-section">
+                <h2 class="component-title">Layout System</h2>
+                
+                <div class="component-item">
+                    <div class="component-label">Grid System</div>
+                    <div class="grid grid-cols-4" style="margin-bottom: var(--space-4);">
+                        <div style="background: var(--color-primary-200); padding: var(--space-4); text-align: center; border-radius: var(--radius-lg);">Col 1</div>
+                        <div style="background: var(--color-primary-200); padding: var(--space-4); text-align: center; border-radius: var(--radius-lg);">Col 2</div>
+                        <div style="background: var(--color-primary-200); padding: var(--space-4); text-align: center; border-radius: var(--radius-lg);">Col 3</div>
+                        <div style="background: var(--color-primary-200); padding: var(--space-4); text-align: center; border-radius: var(--radius-lg);">Col 4</div>
+                    </div>
+                    <div class="grid grid-cols-3">
+                        <div style="background: var(--color-secondary-200); padding: var(--space-4); text-align: center; border-radius: var(--radius-lg);">Col 1</div>
+                        <div style="background: var(--color-secondary-200); padding: var(--space-4); text-align: center; border-radius: var(--radius-lg);">Col 2</div>
+                        <div style="background: var(--color-secondary-200); padding: var(--space-4); text-align: center; border-radius: var(--radius-lg);">Col 3</div>
+                    </div>
+                </div>
+
+                <div class="component-item">
+                    <div class="component-label">Flexbox System</div>
+                    <div class="flex justify-between items-center" style="background: var(--color-neutral-100); padding: var(--space-4); border-radius: var(--radius-lg);">
+                        <div>Left Item</div>
+                        <div>Center Item</div>
+                        <div>Right Item</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>김승욱 교수 - K-MOOC 강의</title>
+    <link rel="stylesheet" href="design-system.css">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <div class="logo-container">
+                    <svg class="logo-svg" width="40" height="40" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                        <!-- Background Circle -->
+                        <circle cx="100" cy="100" r="95" fill="url(#gradient1)" stroke="#2563eb" stroke-width="3"/>
+                        
+                        <!-- Inner Circle -->
+                        <circle cx="100" cy="100" r="75" fill="url(#gradient2)" opacity="0.3"/>
+                        
+                        <!-- Graduation Cap Icon -->
+                        <g transform="translate(100, 80)">
+                            <!-- Cap Base -->
+                            <path d="M-25,15 L25,15 L20,25 L-20,25 Z" fill="#2563eb"/>
+                            <!-- Cap Top -->
+                            <path d="M-25,15 L-20,10 L20,10 L25,15 Z" fill="#1d4ed8"/>
+                            <!-- Tassel -->
+                            <line x1="20" y1="10" x2="25" y2="5" stroke="#fbbf24" stroke-width="2"/>
+                            <circle cx="25" cy="5" r="2" fill="#fbbf24"/>
+                        </g>
+                        
+                        <!-- Data/Analytics Elements -->
+                        <g transform="translate(100, 130)">
+                            <!-- Chart Bars -->
+                            <rect x="-15" y="0" width="4" height="20" fill="#10b981" rx="2"/>
+                            <rect x="-8" y="-5" width="4" height="25" fill="#06b6d4" rx="2"/>
+                            <rect x="-1" y="-10" width="4" height="30" fill="#8b5cf6" rx="2"/>
+                            <rect x="6" y="-8" width="4" height="28" fill="#f59e0b" rx="2"/>
+                            <rect x="13" y="-3" width="4" height="23" fill="#ef4444" rx="2"/>
+                        </g>
+                        
+                        <!-- Korean Initial "김" -->
+                        <text x="100" y="60" font-family="Noto Sans KR, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#1e293b">김</text>
+                        
+                        <!-- English Text -->
+                        <text x="100" y="175" font-family="Noto Sans KR, sans-serif" font-size="12" font-weight="500" text-anchor="middle" fill="#64748b">Prof. KIM</text>
+                        
+                        <!-- Gradient Definitions -->
+                        <defs>
+                            <linearGradient id="gradient1" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#eff6ff;stop-opacity:1" />
+                                <stop offset="100%" style="stop-color:#dbeafe;stop-opacity:1" />
+                            </linearGradient>
+                            <linearGradient id="gradient2" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#2563eb;stop-opacity:1" />
+                                <stop offset="100%" style="stop-color:#1d4ed8;stop-opacity:1" />
+                            </linearGradient>
+                        </defs>
+                    </svg>
+                    <h2 class="logo-text heading heading-5" style="color: var(--color-primary-600); margin: 0;">Prof. 김승욱</h2>
+                </div>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link">홈</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link">소개</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#courses" class="nav-link">강의</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">연락처</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <!-- Background Video -->
+            <video class="hero-bg-video" autoplay muted loop playsinline preload="metadata">
+                <source src="best5.mp4" type="video/mp4">
+                <!-- Fallback image if video fails to load -->
+                <img src="https://picsum.photos/1920/1080?random=1" alt="Background" class="hero-bg-image">
+            </video>
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title heading heading-1">김승욱 교수</h1>
+                <p class="hero-subtitle heading heading-3" style="font-weight: var(--font-weight-light);">K-MOOC 전문 강의자</p>
+                <p class="hero-description text-lg" style="opacity: 0.9;">
+                    빅데이터와 메타버스 시대의 혁신적인 서비스 경영을 연구하고 교육하는 전문가입니다.
+                </p>
+                <div class="hero-buttons flex gap-4">
+                    <a href="#courses" class="btn btn-primary">강의 보기</a>
+                    <a href="#about" class="btn btn-secondary">더 알아보기</a>
+                </div>
+                
+                <!-- Video Controls -->
+                <div class="video-controls">
+                    <button class="video-control-btn" id="playPauseBtn" onclick="toggleVideo()">
+                        <i class="fas fa-pause" id="playPauseIcon"></i>
+                    </button>
+                    <button class="video-control-btn" id="muteBtn" onclick="toggleMute()">
+                        <i class="fas fa-volume-up" id="muteIcon"></i>
+                    </button>
+                </div>
+            </div>
+            <div class="hero-image">
+                <!-- Large Logo -->
+                <div class="hero-logo">
+                    <svg class="hero-logo-svg" width="150" height="150" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                        <!-- Background Circle with Animation -->
+                        <circle cx="100" cy="100" r="95" fill="url(#heroGradient1)" stroke="rgba(255,255,255,0.3)" stroke-width="4" class="logo-bg-animate"/>
+                        
+                        <!-- Inner Circle -->
+                        <circle cx="100" cy="100" r="75" fill="url(#heroGradient2)" opacity="0.4" class="logo-inner-animate"/>
+                        
+                        <!-- Graduation Cap Icon -->
+                        <g transform="translate(100, 80)" class="logo-cap-animate">
+                            <!-- Cap Base -->
+                            <path d="M-25,15 L25,15 L20,25 L-20,25 Z" fill="#ffffff"/>
+                            <!-- Cap Top -->
+                            <path d="M-25,15 L-20,10 L20,10 L25,15 Z" fill="rgba(255,255,255,0.8)"/>
+                            <!-- Tassel -->
+                            <line x1="20" y1="10" x2="25" y2="5" stroke="#fbbf24" stroke-width="2"/>
+                            <circle cx="25" cy="5" r="2" fill="#fbbf24"/>
+                        </g>
+                        
+                        <!-- Data/Analytics Elements -->
+                        <g transform="translate(100, 130)" class="logo-data-animate">
+                            <!-- Chart Bars -->
+                            <rect x="-15" y="0" width="4" height="20" fill="#10b981" rx="2"/>
+                            <rect x="-8" y="-5" width="4" height="25" fill="#06b6d4" rx="2"/>
+                            <rect x="-1" y="-10" width="4" height="30" fill="#8b5cf6" rx="2"/>
+                            <rect x="6" y="-8" width="4" height="28" fill="#f59e0b" rx="2"/>
+                            <rect x="13" y="-3" width="4" height="23" fill="#ef4444" rx="2"/>
+                        </g>
+                        
+                        <!-- Korean Initial "김" -->
+                        <text x="100" y="60" font-family="Noto Sans KR, sans-serif" font-size="28" font-weight="700" text-anchor="middle" fill="#ffffff" class="logo-text-animate">김</text>
+                        
+                        <!-- English Text -->
+                        <text x="100" y="175" font-family="Noto Sans KR, sans-serif" font-size="14" font-weight="500" text-anchor="middle" fill="rgba(255,255,255,0.8)">Prof. KIM</text>
+                        
+                        <!-- Gradient Definitions -->
+                        <defs>
+                            <linearGradient id="heroGradient1" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#667eea;stop-opacity:0.8" />
+                                <stop offset="100%" style="stop-color:#764ba2;stop-opacity:0.8" />
+                            </linearGradient>
+                            <linearGradient id="heroGradient2" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#2563eb;stop-opacity:0.6" />
+                                <stop offset="100%" style="stop-color:#1d4ed8;stop-opacity:0.6" />
+                            </linearGradient>
+                        </defs>
+                    </svg>
+                </div>
+                
+                <div class="profile-card">
+                    <div class="profile-avatar">
+                        <img src="https://picsum.photos/300/300?random=2" alt="김승욱 교수" class="profile-image">
+                    </div>
+                    <h3 class="heading heading-4">김승욱 교수</h3>
+                    <p class="text-base text-secondary">K-MOOC 강의자</p>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-arrow">
+                <i class="fas fa-chevron-down"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="about-background">
+            <img src="https://picsum.photos/1920/1080?random=5" alt="Background" class="about-bg-image">
+            <div class="about-overlay"></div>
+        </div>
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title heading heading-2">교수 소개</h2>
+                <p class="section-subtitle text-lg text-secondary">혁신적인 교육으로 미래를 준비합니다</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3 class="heading heading-4">전문 분야</h3>
+                    <ul class="expertise-list">
+                        <li><i class="fas fa-chart-line"></i> 빅데이터 분석</li>
+                        <li><i class="fas fa-users"></i> 고객관계관리 (CRM)</li>
+                        <li><i class="fas fa-vr-cardboard"></i> 메타버스 서비스 경영</li>
+                        <li><i class="fas fa-brain"></i> 디지털 전환 전략</li>
+                    </ul>
+                    
+                    <h3 class="heading heading-4">교육 철학</h3>
+                    <p class="text-base text-secondary" style="line-height: var(--line-height-relaxed);">
+                        실무 중심의 교육을 통해 학습자들이 실제 업무에서 바로 활용할 수 있는 
+                        지식과 스킬을 습득할 수 있도록 돕습니다. 최신 기술 트렌드를 반영한 
+                        실습 중심의 강의로 디지털 시대의 리더를 양성합니다.
+                    </p>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-item">
+                        <div class="stat-image">
+                            <img src="https://picsum.photos/150/150?random=6" alt="강의" class="stat-img">
+                        </div>
+                        <div class="stat-number heading heading-2" data-target="2">0</div>
+                        <div class="stat-label text-base text-secondary">K-MOOC 강의</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-image">
+                            <img src="https://picsum.photos/150/150?random=7" alt="수강생" class="stat-img">
+                        </div>
+                        <div class="stat-number heading heading-2" data-target="1000">0</div>
+                        <div class="stat-label text-base text-secondary">누적 수강생</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-image">
+                            <img src="https://picsum.photos/150/150?random=8" alt="평점" class="stat-img">
+                        </div>
+                        <div class="stat-number heading heading-2" data-target="4.8">0</div>
+                        <div class="stat-label text-base text-secondary">평균 평점</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Courses Section -->
+    <section id="courses" class="courses">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title heading heading-2">K-MOOC 강의</h2>
+                <p class="section-subtitle text-lg text-secondary">최신 기술 트렌드를 반영한 전문 강의</p>
+            </div>
+            <div class="courses-grid">
+                <div class="course-card">
+                    <div class="course-image">
+                        <img src="https://picsum.photos/600/400?random=3" alt="빅데이터와 고객관계관리" class="course-bg-image">
+                        <div class="course-overlay">
+                            <i class="fas fa-database"></i>
+                        </div>
+                    </div>
+                    <div class="course-content">
+                        <h3 class="heading heading-4">빅데이터와 고객관계관리</h3>
+                        <p class="course-year text-base" style="color: var(--color-primary-600); font-weight: var(--font-weight-medium);">2021년 개설</p>
+                        <p class="course-description text-base text-secondary" style="line-height: var(--line-height-relaxed);">
+                            빅데이터를 활용한 고객관계관리(CRM)의 이론과 실무를 학습합니다. 
+                            고객 데이터 분석을 통한 인사이트 도출 및 마케팅 전략 수립 방법을 다룹니다.
+                        </p>
+                        <div class="course-features">
+                            <span class="feature-tag">빅데이터</span>
+                            <span class="feature-tag">CRM</span>
+                            <span class="feature-tag">데이터분석</span>
+                        </div>
+                        <a href="#" class="course-link">강의 보기 <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <div class="course-card">
+                    <div class="course-image">
+                        <img src="https://picsum.photos/600/400?random=4" alt="메타버스와 서비스 경영" class="course-bg-image">
+                        <div class="course-overlay">
+                            <i class="fas fa-vr-cardboard"></i>
+                        </div>
+                    </div>
+                    <div class="course-content">
+                        <h3 class="heading heading-4">메타버스와 서비스 경영</h3>
+                        <p class="course-year text-base" style="color: var(--color-primary-600); font-weight: var(--font-weight-medium);">2022년 개설</p>
+                        <p class="course-description text-base text-secondary" style="line-height: var(--line-height-relaxed);">
+                            메타버스 환경에서의 서비스 경영 전략과 사례를 소개합니다. 
+                            가상현실을 활용한 새로운 비즈니스 모델과 고객 경험 혁신을 탐구합니다.
+                        </p>
+                        <div class="course-features">
+                            <span class="feature-tag">메타버스</span>
+                            <span class="feature-tag">서비스경영</span>
+                            <span class="feature-tag">혁신</span>
+                        </div>
+                        <a href="#" class="course-link">강의 보기 <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title heading heading-2">연락처</h2>
+                <p class="section-subtitle text-lg">강의 문의 및 상담</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-globe"></i>
+                        <div>
+                            <h4>K-MOOC</h4>
+                            <p>www.kmooc.kr</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-graduation-cap"></i>
+                        <div>
+                            <h4>강의 플랫폼</h4>
+                            <p>K-MOOC 공식 사이트</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-certificate"></i>
+                        <div>
+                            <h4>이수증</h4>
+                            <p>무료 이수증 발급</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-cta">
+                    <h3 class="heading heading-3">지금 바로 시작하세요!</h3>
+                    <p class="text-base" style="opacity: 0.9;">K-MOOC에서 김승욱 교수의 강의를 무료로 수강하실 수 있습니다.</p>
+                    <a href="https://www.kmooc.kr" target="_blank" class="btn btn-primary">K-MOOC 방문하기</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <h3 class="heading heading-5" style="color: var(--color-primary-600);">김승욱 교수</h3>
+                    <p class="text-base text-secondary">K-MOOC 전문 강의자</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#home">홈</a>
+                    <a href="#about">소개</a>
+                    <a href="#courses">강의</a>
+                    <a href="#contact">연락처</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 김승욱 교수. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
